@@ -1,0 +1,36 @@
+.page {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #f5f6fa;
+}
+
+.card {
+  width: 320px;
+  padding: 20px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  display: grid;
+  gap: 10px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+}
+
+button {
+  padding: 10px;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #2f80ed;
+  color: white;
+  font-weight: 600;
+}
+
+.hint { font-size: 13px; color: #555; margin: 0; }
+.error { color: #d11a2a; font-size: 13px; margin: 0; }

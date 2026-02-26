@@ -1,0 +1,10 @@
+.dash {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+}

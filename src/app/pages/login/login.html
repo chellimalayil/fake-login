@@ -1,0 +1,17 @@
+<div class="page">
+  <div class="card">
+    <h2>Login</h2>
+    <p class="hint">Demo: <b>admin</b> / <b>admin123</b></p>
+
+    <label>Username</label>
+    <input [(ngModel)]="username" placeholder="Enter username" />
+
+    <label>Password</label>
+    <input [(ngModel)]="password" type="password" placeholder="Enter password" />
+
+    <button (click)="onLogin()">Login</button>
+
+@if (error) {
+  <p class="error">{{ error }}</p>
+}  </div>
+</div>
